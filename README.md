@@ -89,7 +89,17 @@ Follow the installation instructions and dependency requirements documented for 
 
 ## Usage
 
-Consult the project documentation for configuration, target authorization, assessment execution, and reporting instructions.
+export ARCHIMEDES_RUNTIME_BACKEND=unix_local
+export ARCHIMEDES_LLM="YOUR_LLM_NAME"
+export LLM_API_KEY="<your-openrouter-api-key>"
+
+uv run archimedes --help
+
+# Launch the TUI
+uv run archimedes
+
+# Or run a headless scan
+uv run archimedes -n -t https://example.com --scan-mode quick
 
 Only use Archimedes against systems you own or have explicit permission to test.
 
